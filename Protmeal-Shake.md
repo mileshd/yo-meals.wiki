@@ -11,8 +11,8 @@ Thanks Derek May-West for the name.
 
 ## Steps
  1. Pour milk into blender
- 2. Then banana
- 3. Then walnuts
- 4. Then oatmeal
- 5. Then protein powder
+ 2. Then add banana
+ 3. walnuts
+ 4. oatmeal
+ 5. protein powder in that order
  6. Blend to your hearts content
