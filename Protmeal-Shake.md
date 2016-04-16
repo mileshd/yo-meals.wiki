@@ -1,5 +1,3 @@
-# Protmeal Shake
-
 Type: Breakfast
 
 Thanks Derek May-West for the name.
