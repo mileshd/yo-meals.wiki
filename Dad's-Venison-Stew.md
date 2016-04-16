@@ -2,7 +2,7 @@ Type: Dinner
 
 A hearty stew
 
-Servings: 6 
+Servings: 6
 
 ## Ingredients
  - 2 lbs venison (or beef) cut in 1" chunks
