@@ -1,6 +1,6 @@
 Type: Dinner
 
-A hearty stew
+A hearty stew.
 
 Servings: 6
 
