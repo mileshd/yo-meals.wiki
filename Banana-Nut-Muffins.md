@@ -5,7 +5,7 @@ Can't decide if I go bananas or nuts over these muffins, so i went both.
 ## Ingredients
  - 1 cup whole wheat pastry flour
  - 1 cup all-purpose flour
- - 1 1/2 tbsp baking soda
+ - 1 1/2 tsp baking soda
  - 1/2 tsp salt
  - 4 overripe bananas
  - 1 cup brown sugar
