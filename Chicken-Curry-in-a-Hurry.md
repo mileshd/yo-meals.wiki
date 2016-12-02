@@ -1,6 +1,6 @@
 Type: Dinner
 
-If India was made of salt and fat.
+Curry, meet comfort food.
 
 ## Ingredients
  - 1 cup rice
