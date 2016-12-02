@@ -2,6 +2,10 @@ Type: Dinner
 
 Curry, meet comfort food.
 
+Prep Time: 15 min
+Cook Time: 20 min
+Total Time: 35 min
+
 ## Ingredients
  - 1 cup rice
  - 1 1/2 tbsp olive oil
